@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REMIBOI DESIGNS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="playWelcomeMessage()">
+
+  <header class="fade-in">
+    <img src="images/Remi (2).jpg" width="30%" alt="REMIBOI Logo" class="logo slide-down">
+    <h1>REMIBOI DESIGNS</h1>
+    <p><h3>Purpose:
+        <br> is to express an idea <br>or evoke an emotion through visual elements <br>
+       </h3></p>
+  </header>
+
+  <nav class="slide-up">
+    <a href="index.html">Home</a>
+    <a href="aboutremi.html">About</a>
+        <a href="contact.html">Contact</a>
+  </nav>
+
+  <main class="fade-in">
+    <h2>Welcome to REMIBOI DESIGNS</h2>
+    <p> <h3>we design to make you happy</h3></p>
+  </main>
+
+  <footer class="fade-in">
+    <p>&copy; 2026 REMIBOI DESIGNS. All rights reserved.</p>
+  </footer>
+
+  
+  <script>
+    function playWelcomeMessage() {
+      const audio = new SpeechSynthesisUtterance("Welcome to REMIBOI graphics and designing, designed by your guy ..,REMIBOI we design to make you happy... Enjoy!!! ....");
+      audio.pitch = 1;
+      audio.rate = 1;
+      audio.volume = 1;
+      speechSynthesis.speak(audio);
+    }
+  </script>
+
+</body>
+</html>
